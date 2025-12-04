@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+
+# Database
+data/*.db
+
+# Models
+models/*.pkl
+
+# VS Code
+.vscode/
+
+# Streamlit cache
+.cache/
